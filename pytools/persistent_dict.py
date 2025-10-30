@@ -821,7 +821,7 @@ class WriteOncePersistentDict(_PersistentDictBase[K, V]):
         self._fetch.cache_clear()
 
 
-class PersistentDict(_PersistentDictBase[K, V]):
+class PersistentDict():
     """A concurrent disk-backed dictionary.
 
     .. automethod:: __init__
