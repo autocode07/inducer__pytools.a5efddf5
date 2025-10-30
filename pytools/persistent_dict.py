@@ -651,7 +651,7 @@ class _PersistentDictBase(Generic[K, V]):
         self._make_container_dir()
 
 
-class WriteOncePersistentDict(_PersistentDictBase[K, V]):
+class WriteOncePersistentDict():
     """A concurrent disk-backed dictionary that disallows overwriting/
     deletion (but allows removing all entries).
 
