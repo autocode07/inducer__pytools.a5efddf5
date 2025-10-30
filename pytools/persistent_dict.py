@@ -163,13 +163,13 @@ class LockManager(CleanupBase):
 
 class ItemDirManager(CleanupBase):
     def __init__(self, cleanup_m, path, delete_on_error):
-        from os.path import isdir
+            from os.path import isdir
 
-        self.existed = isdir(path)
-        self.path = path
-        self.delete_on_error = delete_on_error
+            self.existed = isdir(path)
+            self.path = path
+            self.delete_on_error = delete_on_error
 
-        cleanup_m.register(self)
+            cleanup_m.register(self)
 
     def reset(self):
         try:

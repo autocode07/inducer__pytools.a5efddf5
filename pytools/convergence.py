@@ -195,31 +195,22 @@ def stringify_eocs(*eocs: EOCRecorder,
 # {{{ p convergence verifier
 
 class PConvergenceVerifier:
+
     def __init__(self):
-        self.orders = []
-        self.errors = []
+        """TODO: Implement this function"""
+        pass
 
     def add_data_point(self, order, error):
-        self.orders.append(order)
-        self.errors.append(error)
+        """TODO: Implement this function"""
+        pass
 
     def __str__(self):
-        from pytools import Table
-        tbl = Table()
-        tbl.add_row(("p", "error"))
-
-        for p, err in zip(self.orders, self.errors):
-            tbl.add_row((str(p), str(err)))
-
-        return str(tbl)
+        """TODO: Implement this function"""
+        pass
 
     def __call__(self):
-        orders = np.array(self.orders, np.float64)
-        errors = np.abs(np.array(self.errors, np.float64))
-
-        rel_change = np.diff(1e-20 + np.log10(errors)) / np.diff(orders)
-
-        assert (rel_change < -0.2).all()
+        """TODO: Implement this function"""
+        pass
 
 # }}}
 
