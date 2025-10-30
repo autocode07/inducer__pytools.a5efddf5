@@ -558,7 +558,8 @@ class _PersistentDictBase(Generic[K, V]):
         self._make_container_dir()
 
     @staticmethod
-    def _warn(msg: str, category: Any = UserWarning, stacklevel: int = 0) -> None:
+    def _warn(msg: str, category: Any=UserWarning, stacklevel: int=0) ->None:
+        """TODO: Implement this function"""
         from warnings import warn
         warn(msg, category, stacklevel=1 + stacklevel)
 
